@@ -1,0 +1,64 @@
+{
+  "cards": [
+    {
+      "id": 1,
+      "name": "Shield Bearer",
+      "cost": 2,
+      "power": 3,
+      "ability": {
+        "type": "GainPoints",
+        "value": 2
+      }
+    },
+    {
+      "id": 2,
+      "name": "Soul Thief",
+      "cost": 3,
+      "power": 4,
+      "ability": {
+        "type": "StealPoints",
+        "value": 3
+      }
+    },
+    {
+      "id": 3,
+      "name": "Power Doubler",
+      "cost": 2,
+      "power": 2,
+      "ability": {
+        "type": "DoublePower",
+        "value": 2
+      }
+    },
+    {
+      "id": 4,
+      "name": "Insight Mage",
+      "cost": 1,
+      "power": 1,
+      "ability": {
+        "type": "DrawExtraCard",
+        "value": 1
+      }
+    },
+    {
+      "id": 5,
+      "name": "Shadow Disruptor",
+      "cost": 3,
+      "power": 3,
+      "ability": {
+        "type": "DiscardOpponentRandomCard",
+        "value": 1
+      }
+    },
+    {
+      "id": 6,
+      "name": "Card Breaker",
+      "cost": 4,
+      "power": 5,
+      "ability": {
+        "type": "DestroyOpponentCardInPlay",
+        "value": 1
+      }
+    }
+  ]
+}
